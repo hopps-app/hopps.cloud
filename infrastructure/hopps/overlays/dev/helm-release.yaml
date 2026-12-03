@@ -160,7 +160,7 @@ spec:
               - admin.dev.${DOMAIN_2}
     zugferd:
       image:
-        tag: "1194"
+        tag: "1195"
       envFrom:
         - secretRef:
             name: zugferd
