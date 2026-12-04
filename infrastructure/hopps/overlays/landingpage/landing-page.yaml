@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: landing-page
-          image: ghcr.io/hopps-app/landing-page:v34
+          image: ghcr.io/hopps-app/landing-page:v35
           envFrom:
             - secretRef:
                 name: landing-page
