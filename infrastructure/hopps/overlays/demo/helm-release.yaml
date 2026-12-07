@@ -151,7 +151,7 @@ spec:
               - admin.demo.${DOMAIN_2}
     zugferd:
       image:
-        tag: "1202"
+        tag: "1207"
       envFrom:
         - secretRef:
             name: zugferd
