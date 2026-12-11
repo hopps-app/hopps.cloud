@@ -15,7 +15,7 @@ spec:
     # az-document-ai
     azDocumentAi:
       image:
-        tag: "1213"
+        tag: "1217"
       envFrom:
         - secretRef:
             name: az-document-ai
