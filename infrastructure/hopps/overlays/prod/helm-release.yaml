@@ -15,14 +15,14 @@ spec:
     # az-document-ai
     azDocumentAi:
       image:
-        tag: "1207"
+        tag: "1217"
       envFrom:
         - secretRef:
             name: az-document-ai
     # org
     org:
       image:
-        tag: "1207"
+        tag: "1217"
       envFrom:
         - secretRef:
             name: org
@@ -82,7 +82,7 @@ spec:
     # frontend
     frontend:
       image:
-        tag: "1675"
+        tag: "1698"
       envFrom:
         - secretRef:
             name: frontend
@@ -127,7 +127,7 @@ spec:
     # admin
     admin:
       image:
-        tag: "352"
+        tag: "378"
       envFrom:
         - secretRef:
             name: frontend
@@ -155,7 +155,7 @@ spec:
               - admin.${DOMAIN_2}
     zugferd:
       image:
-        tag: "1207"
+        tag: "1217"
       envFrom:
         - secretRef:
             name: zugferd
