@@ -132,7 +132,7 @@ spec:
     # admin
     admin:
       image:
-        tag: "454"
+        tag: "460"
       envFrom:
         - secretRef:
             name: frontend
