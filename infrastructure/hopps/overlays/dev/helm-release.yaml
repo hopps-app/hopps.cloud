@@ -22,7 +22,7 @@ spec:
     # org
     org:
       image:
-        tag: "1243"
+        tag: "1271"
       envFrom:
         - secretRef:
             name: org
