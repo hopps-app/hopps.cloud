@@ -86,7 +86,7 @@ spec:
     # frontend
     frontend:
       image:
-        tag: "1769"
+        tag: "1770"
       envFrom:
         - secretRef:
             name: frontend
